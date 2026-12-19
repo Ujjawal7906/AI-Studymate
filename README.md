@@ -90,7 +90,6 @@ This planning-only commit does not yet contain an executable application. After 
 ## Security
 
 - Never commit `.env`, API keys, tokens, passwords, or private student documents.
-- Use `.env.example` only for variable names and placeholder values.
 - Use public, self-authored, or mentor-approved PDFs for testing.
 - Keep local vector-store and SQLite data out of Git.
 - Confirm Gemini API data-handling terms before processing sensitive documents.
